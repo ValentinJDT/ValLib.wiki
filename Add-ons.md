@@ -1,4 +1,4 @@
-# Install addons
+# Install add-ons
 
 You can initiate plugin and/or command directory with:<br/>
 ```kotlin
@@ -58,7 +58,7 @@ You can see three functions :
 It's time to do any things you want !
 
 
-# Build an addon
+# Build an add-on
 
 Use `gradlew build` and `gradlew jar`.
 The jar file is created in `build\libs`.
