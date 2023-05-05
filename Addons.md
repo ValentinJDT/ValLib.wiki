@@ -43,7 +43,7 @@ Before starting to make your own add-on, install the [EmptyTerminal](https://git
 To create a plugin, execute this command: `template command ./`
 This command generates an empty project.
 
-Your main class is in "src\main\kotlin\org\example\plugin\command". <br/>
+Your main class is in `src\main\kotlin\org\example\plugin\command`. <br/>
 You can rename the package but rename it too in `build.gradle.kts`.<br/>
 The main class is defined in `resources\plugin.properties`.<br/>
 You can add others properties but don't remove `main=<class>` otherwise your plugin will not load.
