@@ -35,6 +35,36 @@ EventRegister.registerListener(EventListener())
 
 # Create Event
 
+It exists 2 types of event:
+* Classic
+* Cancellable
+
+## Classic
+
+To creates a classic event, make a class and implement `Event`:
+```kotlin
+class BasicEvent: Event
+```
+
+Congrat's you have your first event !
+
+You can add some information if you want:
+```kotlin
+data class BasicEvent(val cause: String, val src: String): Event
+```
+
+## Cancellable
+
+A cancellable event can prevent some actions.
+
+To creates a classic event, make a class and implement `Event` and `Cancellable`:
+```kotlin
+class BasicEvent: Event
+```
+
+`Cancellable` adds `cancel: Boolean` on the event.
+You can change this value when the event is in a listener.
+
 # Run Event
 
 To run an event, you need to call the run event function :
@@ -42,22 +72,26 @@ To run an event, you need to call the run event function :
 EventRegister.runEvent(MyCustomTargetedEvent())
 ```
 
-`EventRegister.runEvent` returns `true` if the event is passed.<br/>
+`EventRegister.runEvent` returns `true` if the event can pass.<br/>
 You can intercept it like that:
 ```kotlin
-if(EventRegister.runEvent(MyCustomTargetedEvent())) {
-  println("Event passed with success !")
+val file = File("./data.mdb")
+
+if(EventRegister.runEvent(CreateFileEvent(file))) {
+  if(file.exists()) {
+    file.createNewFile()
+  }
 } else {
   println("Event cancelled")
 }
 ```
 
-If you want to execute every super class event of your object, you can add a second parametter :
+If you want to execute every super class event of your object, you can add a second parameter :
 ```kotlin
 EventRegister.runEvent(SuperBasicEvent("./data.mdb"), true)
 ```
 
-In this case, if you have an event structure like that, it runs every superclass event handler :
+In this case, if you have an event structure like that, it runs every super class event handlers :
 ```kotlin
 open class BasicEvent: Event, Cancellable {
     override var cancel: Boolean = false
