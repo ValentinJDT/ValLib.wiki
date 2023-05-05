@@ -48,11 +48,7 @@ EventRegister.runEvent(SuperBasicEvent("./data.mdb"), true)
 ```
 
 In this case, if you have an event structure like that, it runs every superclass event handler :
-```
-Event
-  -> BasicEvent
-       -> SuperBasicEvent
-
+```kotlin
 open class BasicEvent: Event, Cancellable {
     override var cancel: Boolean = false
 }
