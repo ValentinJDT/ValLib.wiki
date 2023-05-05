@@ -1,6 +1,6 @@
 # Install addons
 
-You can initiate plugin and/or command directory with:
+You can initiate plugin and/or command directory with:<br/>
 `PluginLoader.createInstance<Plugin>()`
 `PluginLoader.createInstance<Command>()`
 
