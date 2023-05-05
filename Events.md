@@ -59,10 +59,12 @@ A cancellable event can prevent some actions.
 
 To creates a classic event, make a class and implement `Event` and `Cancellable`:
 ```kotlin
-class BasicEvent: Event
+class BasicEvent: Event, Cancellable {
+  override var cancel: Boolean = false
+}
 ```
 
-`Cancellable` adds `cancel: Boolean` on the event.
+`Cancellable` adds `val cancel: Boolean` in the event.
 You can change this value when the event is in a listener.
 
 # Run Event
