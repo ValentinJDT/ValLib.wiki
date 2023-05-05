@@ -32,3 +32,37 @@ After that, you need to register this listener in the EventRegister object:
 ```kotlin
 EventRegister.registerListener(EventListener())
 ```
+
+# Create Event
+
+# Run Event
+
+To run an event, you need to call the run event function :
+```kotlin
+EventRegister.runEvent(MyCustomTargetedEvent())
+```
+
+If you want to execute every super class event of your object, you can add a second parametter :
+```kotlin
+EventRegister.runEvent(SuperBasicEvent(), true)
+```
+
+In this case, if you have an event structure like that, it runs every superclass event handler :
+```
+Event
+  -> BasicEvent
+       -> SuperBasicEvent
+```
+
+It runs :
+```kotlin
+  @EventHandler
+  fun onMyCustomBasicEvent(event: BasicEvent) {
+    println("Super class event called !")
+  }
+
+  @EventHandler
+  fun onMyCustomSuperBasicEvent(event: SuperBasicEvent) {
+    println("Event called !")
+  }
+```
