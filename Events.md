@@ -42,6 +42,16 @@ To run an event, you need to call the run event function :
 EventRegister.runEvent(MyCustomTargetedEvent())
 ```
 
+`EventRegister.runEvent` returns `true` if the event is passed.<br/>
+You can intercept it like that:
+```kotlin
+if(EventRegister.runEvent(MyCustomTargetedEvent())) {
+  println("Event passed with success !")
+} else {
+  println("Event cancelled")
+}
+```
+
 If you want to execute every super class event of your object, you can add a second parametter :
 ```kotlin
 EventRegister.runEvent(SuperBasicEvent("./data.mdb"), true)
