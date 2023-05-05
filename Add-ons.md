@@ -16,7 +16,7 @@ You can create your own plugins and commands diretories but find out by yourself
 
 # Create a plugin
 
-Before starting to make your own addon, install the [EmptyTerminal](https://github.com/ValentinJDT/EmptyTerminal-App/wiki/Start-the-terminal#installation) and install [this command](https://github.com/ValentinJDT/TemplateCommand-ETC/releases) in your terminal.
+Before starting to make your own add-on, install the [EmptyTerminal](https://github.com/ValentinJDT/EmptyTerminal-App/wiki/Start-the-terminal#installation) and install [this command](https://github.com/ValentinJDT/TemplateCommand-ETC/releases) in your terminal.
 
 To create a plugin, execute this command: `template plugin ./`
 This command generates an empty project.
@@ -38,7 +38,7 @@ It's time to do any things you want !
 
 # Create a command
 
-Before starting to make your own addon, install the [EmptyTerminal](https://github.com/ValentinJDT/EmptyTerminal-App/wiki/Start-the-terminal#installation) and install [this command](https://github.com/ValentinJDT/TemplateCommand-ETC/releases) in your terminal.
+Before starting to make your own add-on, install the [EmptyTerminal](https://github.com/ValentinJDT/EmptyTerminal-App/wiki/Start-the-terminal#installation) and install [this command](https://github.com/ValentinJDT/TemplateCommand-ETC/releases) in your terminal.
 
 To create a plugin, execute this command: `template command ./`
 This command generates an empty project.
