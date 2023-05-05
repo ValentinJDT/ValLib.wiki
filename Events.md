@@ -44,7 +44,7 @@ EventRegister.runEvent(MyCustomTargetedEvent())
 
 If you want to execute every super class event of your object, you can add a second parametter :
 ```kotlin
-EventRegister.runEvent(SuperBasicEvent(), true)
+EventRegister.runEvent(SuperBasicEvent("./data.mdb"), true)
 ```
 
 In this case, if you have an event structure like that, it runs every superclass event handler :
@@ -52,17 +52,23 @@ In this case, if you have an event structure like that, it runs every superclass
 Event
   -> BasicEvent
        -> SuperBasicEvent
+
+open class BasicEvent: Event, Cancellable {
+    override var cancel: Boolean = false
+}
+
+data class SuperBasicEvent(val src: String): BasicEvent()
 ```
 
 It runs :
-```kotlin
-  @EventHandler
-  fun onMyCustomBasicEvent(event: BasicEvent) {
-    println("Super class event called !")
-  }
-
+```kotlin  
   @EventHandler
   fun onMyCustomSuperBasicEvent(event: SuperBasicEvent) {
     println("Event called !")
+  }
+
+  @EventHandler
+  fun onMyCustomBasicEvent(event: BasicEvent) {
+    println("Super class event called too !")
   }
 ```
