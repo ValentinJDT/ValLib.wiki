@@ -1,8 +1,10 @@
 # Install addons
 
 You can initiate plugin and/or command directory with:<br/>
-`PluginLoader.createInstance<Plugin>()`
-`PluginLoader.createInstance<Command>()`
+```kotlin
+PluginLoader.createInstance<Plugin>()
+PluginLoader.createInstance<Command>()
+```
 
 It will create two folders:
 * commands
