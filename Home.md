@@ -1,10 +1,10 @@
 # Welcome to the ValLib wiki!
 
-## Events
+## [Events](https://github.com/ValentinJDT/ValLib/wiki/Events)
 
-* Register Listener
-* Create Event
-* Run Event
+* [Register Listener](https://github.com/ValentinJDT/ValLib/wiki/Events#register-listener)
+* [Create Event](https://github.com/ValentinJDT/ValLib/wiki/Events#create-event)
+* [Run Event](https://github.com/ValentinJDT/ValLib/wiki/Events#run-event)
 
 ## [Add-ons](https://github.com/ValentinJDT/ValLib/wiki/Addons)
 
