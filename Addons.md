@@ -6,7 +6,7 @@ PluginLoader.createInstance<Plugin>()
 PluginLoader.createInstance<Command>()
 ```
 
-It will create two folders:
+It will create two folders when you launch your application:
 * commands
 * plugins
 
