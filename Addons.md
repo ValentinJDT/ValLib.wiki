@@ -12,7 +12,7 @@ It will create two folders when you launch your application:
 
 Then, drag and drop your files in commands or plugins as you want.
 
-You can create your own plugins and commands diretories but find out by yourself!
+You can create your own plugins and commands directories but find out by yourself!
 
 # Create a plugin
 
